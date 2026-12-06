@@ -51,13 +51,15 @@ Pay-per-call remote Streamable HTTP MCP marketplace (`<4.5 KB`, 5 meta-tools) wi
 - **Commercial Hygiene**: Fixed engineering fees (0% Datadog savings share, 0% contingency brokering, statutory NY/CA/FL/IL/NJ/MI fixed-tier RCM licensing, Kovel attorney-client privilege structure).
 
 <!-- GEN7-X402-BEGIN -->
-### Gen-7 Supramolecular Proof Graph, 2027 EU Mega-Cliffs & Live x402 Paid APIs
+### Gen-7 & Gen-8 Supramolecular Proof Graph, EU AI Act / DORA / CBAM / CRA & 7 Live x402 Paid APIs
 
-- **AI / MCP Auto-Discovery**: [`llms.txt`](https://pjrpjr.github.io/llms.txt) · [`llms-full.txt`](https://pjrpjr.github.io/llms-full.txt) · [`.well-known/mcp.json`](https://pjrpjr.github.io/.well-known/mcp.json) · [`server.json`](https://pjrpjr.github.io/server.json)
-- **10-Tool Zero-Dep MCP Server (`v0.2.0`)**: [`sovereign-verify-mcp`](https://github.com/pjrpjr/sovereign-verify-mcp) (`uvx --from git+https://github.com/pjrpjr/sovereign-verify-mcp sovereign-verify-mcp`)
-- **Gen-7 2027 EU Statutory Hard Cliffs (MIT, 0 external pip deps)**:
-  - [`cbam-seal-2027-lite`](https://github.com/pjrpjr/cbam-seal-2027-lite) ([Live Verifier](https://pjrpjr.github.io/cbam-seal-2027-lite/)) — EU CBAM `(EU) 2023/956` + Omnibus `(EU) 2025/2083` Sept 30 2027 surrender, 50t de minimis & €100/tCO2e Art. 26 dual-key sealer
-  - [`cra-seal-2027-lite`](https://github.com/pjrpjr/cra-seal-2027-lite) ([Live Verifier](https://pjrpjr.github.io/cra-seal-2027-lite/)) — EU Cyber Resilience Act `(EU) 2024/2847` CycloneDX/SPDX SBOM Merkle, live Art. 14 24h/72h/14d SLA & Annex V DoC sealer (€15M / 2.5% fines)
-- **Homebrew Tap (`14` Formulae)**: `brew tap pjrpjr/sovereign` ([`homebrew-sovereign`](https://github.com/pjrpjr/homebrew-sovereign))
-- **5 Live Base Mainnet `x402` USDC Autonomous Agent Hands** ([Causal Bazaar](https://store-v2.206.189.67.53.sslip.io/x402/info)): `sovereign_dd2vm_live_compiler` ($0.025) · `sovereign_nsa_idr_live_packer` ($0.050) · `sovereign_48e_macr_live_auditor` ($0.075) · `sovereign_ppwr_pfas_live_sealer` ($0.050) · `sovereign_supramolecular_chain_sealer` ($0.100)
+- **AI / MCP Auto-Discovery**: [`llms.txt`](https://pjrpjr.github.io/llms.txt) · [`llms-full.txt`](https://pjrpjr.github.io/llms-full.txt) · [`.well-known/mcp.json`](https://pjrpjr.github.io/.well-known/mcp.json) · [`server.json`](https://pjrpjr.github.io/server.json) · [HuggingFace Interactive Mirror](https://huggingface.co/spaces/1111dw/sovereign-verification-hub)
+- **12-Tool Zero-Dep MCP Server (`v0.3.0`)**: [`sovereign-verify-mcp`](https://github.com/pjrpjr/sovereign-verify-mcp) (`uvx --from git+https://github.com/pjrpjr/sovereign-verify-mcp sovereign-verify-mcp`)
+- **Gen-7 & Gen-8 EU Statutory Hard Cliffs (MIT, 0 external pip deps)**:
+  - [`aia-annex4-lite`](https://github.com/pjrpjr/aia-annex4-lite) ([Live Verifier](https://pjrpjr.github.io/aia-annex4-lite/)) — EU AI Act `(EU) 2024/1689` Art. 5 gate (€35M/7%), 9/9 Annex IV Merkle & Art. 12 SHA-256 log chain dual-key sealer
+  - [`dora-roi-seal-lite`](https://github.com/pjrpjr/dora-roi-seal-lite) ([Live Verifier](https://pjrpjr.github.io/dora-roi-seal-lite/)) — EU DORA `(EU) 2022/2554` & ITS `(EU) 2024/2956` RoI (exact ISO 17442 Mod-97 LEI & Art. 30 CIF) dual-key sealer
+  - [`cbam-seal-2027-lite`](https://github.com/pjrpjr/cbam-seal-2027-lite) ([Live Verifier](https://pjrpjr.github.io/cbam-seal-2027-lite/)) — EU CBAM `(EU) 2023/956` + Omnibus `(EU) 2025/2083` Sept 30 2027 surrender, 50t de minimis & €100/tCO2e Art. 26 sealer
+  - [`cra-seal-2027-lite`](https://github.com/pjrpjr/cra-seal-2027-lite) ([Live Verifier](https://pjrpjr.github.io/cra-seal-2027-lite/)) — EU Cyber Resilience Act `(EU) 2024/2847` CycloneDX/SPDX SBOM Merkle, live Art. 14 24h/72h/14d SLA & Annex V DoC sealer (€15M / 2.5%)
+- **Homebrew Tap (`16` Formulae)**: `brew tap pjrpjr/sovereign` ([`homebrew-sovereign`](https://github.com/pjrpjr/homebrew-sovereign))
+- **7 Live Base Mainnet `x402` USDC Autonomous Agent Hands** ([x402 Discovery](https://store-v2.206.189.67.53.sslip.io/x402/info)): `sovereign_dd2vm_live_compiler` ($0.025) · `sovereign_nsa_idr_live_packer` ($0.050) · `sovereign_48e_macr_live_auditor` ($0.075) · `sovereign_ppwr_pfas_live_sealer` ($0.050) · `sovereign_eu_ai_act_annex4_sealer` ($0.075) · `sovereign_eu_dora_roi_sealer` ($0.075) · `sovereign_supramolecular_chain_sealer` ($0.100)
 <!-- GEN7-X402-END -->
