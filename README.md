@@ -47,3 +47,15 @@ Pay-per-call remote Streamable HTTP MCP marketplace (`<4.5 KB`, 5 meta-tools) wi
 - **Zero External Dependencies**: Pure Python 3.10+ stdlib + native OpenSSL `Ed25519` & `ts` (RFC 3161).
 - **Bilateral Anti-GIGO Architecture**: Hardware/meter/CBP/LIMS external anchors + dual-key independent counterparty co-signing (`require_distinct_keys=True`) + fail-closed exit codes (`2`) on statutory breaches.
 - **Commercial Hygiene**: Fixed engineering fees (0% Datadog savings share, 0% contingency brokering, statutory NY/CA/FL/IL/NJ/MI fixed-tier RCM licensing, Kovel attorney-client privilege structure).
+
+<!-- GEN7-X402-BEGIN -->
+### Gen-7 Supramolecular Proof Graph, 2027 EU Mega-Cliffs & Live x402 Paid APIs
+
+- **AI / MCP Auto-Discovery**: [`llms.txt`](https://pjrpjr.github.io/llms.txt) · [`llms-full.txt`](https://pjrpjr.github.io/llms-full.txt) · [`.well-known/mcp.json`](https://pjrpjr.github.io/.well-known/mcp.json) · [`server.json`](https://pjrpjr.github.io/server.json)
+- **10-Tool Zero-Dep MCP Server (`v0.2.0`)**: [`sovereign-verify-mcp`](https://github.com/pjrpjr/sovereign-verify-mcp) (`uvx --from git+https://github.com/pjrpjr/sovereign-verify-mcp sovereign-verify-mcp`)
+- **Gen-7 2027 EU Statutory Hard Cliffs (MIT, 0 external pip deps)**:
+  - [`cbam-seal-2027-lite`](https://github.com/pjrpjr/cbam-seal-2027-lite) ([Live Verifier](https://pjrpjr.github.io/cbam-seal-2027-lite/)) — EU CBAM `(EU) 2023/956` + Omnibus `(EU) 2025/2083` Sept 30 2027 surrender, 50t de minimis & €100/tCO2e Art. 26 dual-key sealer
+  - [`cra-seal-2027-lite`](https://github.com/pjrpjr/cra-seal-2027-lite) ([Live Verifier](https://pjrpjr.github.io/cra-seal-2027-lite/)) — EU Cyber Resilience Act `(EU) 2024/2847` CycloneDX/SPDX SBOM Merkle, live Art. 14 24h/72h/14d SLA & Annex V DoC sealer (€15M / 2.5% fines)
+- **Homebrew Tap (`14` Formulae)**: `brew tap pjrpjr/sovereign` ([`homebrew-sovereign`](https://github.com/pjrpjr/homebrew-sovereign))
+- **5 Live Base Mainnet `x402` USDC Autonomous Agent Hands** ([Causal Bazaar](https://store-v2.206.189.67.53.sslip.io/x402/info)): `sovereign_dd2vm_live_compiler` ($0.025) · `sovereign_nsa_idr_live_packer` ($0.050) · `sovereign_48e_macr_live_auditor` ($0.075) · `sovereign_ppwr_pfas_live_sealer` ($0.050) · `sovereign_supramolecular_chain_sealer` ($0.100)
+<!-- GEN7-X402-END -->
