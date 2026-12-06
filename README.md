@@ -26,6 +26,8 @@ Zero-dependency, pure-stdlib, offline-verifiable **Ed25519 Bilateral Co-Sign & R
 | 12 | **[`sovereign-verify-mcp`](https://github.com/pjrpjr/sovereign-verify-mcp)** | [MCP Docs](https://pjrpjr.github.io/sovereign-verify-mcp/) | Zero-dependency 8-in-1 stdio MCP Server for Claude Desktop, Cursor & Windsurf | [Enterprise MCP](https://github.com/pjrpjr/sovereign-verify-mcp/issues/new/choose) |
 | 13 | **[`smeltgate-232-lite`](https://github.com/pjrpjr/smeltgate-232-lite)** | [Live Oracle](https://store-v2.206.189.67.53.sslip.io) | Section 232 live USITC HTS (`9903.85.68`) & 19 U.S.C. 1484/1592 audit packet | [Section 232 Intake](https://github.com/pjrpjr/smeltgate-232-lite/issues/new?template=customs-audit-inquiry.yml) |
 | 14 | **[`ainaive-cloud-offload-lite`](https://github.com/pjrpjr/ainaive-cloud-offload-lite)** | [x402 Oracles](https://store-v2.206.189.67.53.sslip.io) | Zero-dep SSRF-hardened Zero-RAM web-to-Markdown fetcher, air-gapped Daytona sandbox exec & multi-cloud router | [x402 Quickstart](https://github.com/pjrpjr/causal-bazaar/releases/tag/v2.1.0) |
+| 15 | **[`iron-atoms`](https://github.com/pjrpjr/iron-atoms)** | [WASM Playground](https://pjrpjr.github.io/iron-atoms/) | 7 OMEGA-100x zero-dep math micro-kernels, 46 KB `no_std` Rust/WASM runtime & PyPI/npm SDKs (`v1.0.0`) | [WASM / x402](https://github.com/pjrpjr/iron-atoms/releases/tag/v1.0.0) |
+| 16 | **[`fast-ipaddress-cext`](https://github.com/pjrpjr/fast-ipaddress-cext)** | [Bazaar Card](https://store-v2.206.189.67.53.sslip.io/card/fast_ipaddress_cext_dropin_v1_1_2) | Zero-copy C99 CPython C-API dual-stack IPv4/IPv6 drop-in & DIR-16/Waldvogel LPM (`v1.2.1`) | [Release v1.2.1](https://github.com/pjrpjr/fast-ipaddress-cext/releases/tag/v1.2.1) |
 
 ---
 
