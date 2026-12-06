@@ -25,17 +25,21 @@ Zero-dependency, pure-stdlib, offline-verifiable **Ed25519 Bilateral Co-Sign & R
 | 11 | **[`ppwr-seal-2027-lite`](https://github.com/pjrpjr/ppwr-seal-2027-lite)** | [PPWR Demo](https://pjrpjr.github.io/ppwr-seal-2027-lite/) | **EU PPWR 2025/40** (Feb 12, 2027 fines) PFAS, formulation-drift & Art.39 DoC | [ISO 17025 Lab Kit](https://github.com/pjrpjr/ppwr-seal-2027-lite/issues/new/choose) |
 | 12 | **[`sovereign-verify-mcp`](https://github.com/pjrpjr/sovereign-verify-mcp)** | [MCP Docs](https://pjrpjr.github.io/sovereign-verify-mcp/) | Zero-dependency 8-in-1 stdio MCP Server for Claude Desktop, Cursor & Windsurf | [Enterprise MCP](https://github.com/pjrpjr/sovereign-verify-mcp/issues/new/choose) |
 | 13 | **[`smeltgate-232-lite`](https://github.com/pjrpjr/smeltgate-232-lite)** | [Live Oracle](https://store-v2.206.189.67.53.sslip.io) | Section 232 live USITC HTS (`9903.85.68`) & 19 U.S.C. 1484/1592 audit packet | [Section 232 Intake](https://github.com/pjrpjr/smeltgate-232-lite/issues/new?template=customs-audit-inquiry.yml) |
+| 14 | **[`ainaive-cloud-offload-lite`](https://github.com/pjrpjr/ainaive-cloud-offload-lite)** | [x402 Oracles](https://store-v2.206.189.67.53.sslip.io) | Zero-dep SSRF-hardened Zero-RAM web-to-Markdown fetcher, air-gapped Daytona sandbox exec & multi-cloud router | [x402 Quickstart](https://github.com/pjrpjr/causal-bazaar/releases/tag/v2.1.0) |
 
 ---
 
 ## Live Autonomous Agent APIs (`Causal Bazaar` · 5-Meta-Tool MCP + Base USDC `x402`)
 
-Pay-per-call remote Streamable HTTP MCP marketplace (`<4.5 KB`, 5 meta-tools) with Base Mainnet USDC (`eip155:8453`) `x402` rails ([`https://store-v2.206.189.67.53.sslip.io/x402/info`](https://store-v2.206.189.67.53.sslip.io/x402/info)) · **Official MCP Registry**: [`io.github.pjrpjr/causal-bazaar`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.pjrpjr%2Fcausal-bazaar/versions/2.0.0) · **Glama Connector**: [`io.github.pjrpjr/causal-bazaar`](https://glama.ai/mcp/connectors/io.github.pjrpjr/causal-bazaar) · **MIT Source**: [`pjrpjr/causal-bazaar`](https://github.com/pjrpjr/causal-bazaar) (`v2.0.0`):
+Pay-per-call remote Streamable HTTP MCP marketplace (`<4.5 KB`, 5 meta-tools) with Base Mainnet USDC (`eip155:8453`) `x402` rails ([`https://store-v2.206.189.67.53.sslip.io/x402/info`](https://store-v2.206.189.67.53.sslip.io/x402/info)) · **Official MCP Registry**: [`io.github.pjrpjr/causal-bazaar`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.pjrpjr%2Fcausal-bazaar/versions/2.0.0) · **Glama Connector**: [`io.github.pjrpjr/causal-bazaar`](https://glama.ai/mcp/connectors/io.github.pjrpjr/causal-bazaar) · **MIT Source & Zero-Dep Python/TS x402 Buyer SDKs**: [`pjrpjr/causal-bazaar`](https://github.com/pjrpjr/causal-bazaar) ([`v2.1.0`](https://github.com/pjrpjr/causal-bazaar/releases/tag/v2.1.0)):
 
 - `part202_us_forensic_oracle_live` (`$0.05` / call) — US-direct 28 CFR Part 202 `/ads.txt`, `sellers.json`, cookie-sync & FreeTSA RFC 3161 forensic oracle.
 - `smeltgate_232_usitc_oracle_live` (`$0.03` / call) — Section 232 live USITC Reststop HTS & Reasonable Care audit oracle.
 - `evm_proxy_sourcify_oracle_live` (`$0.03` / call) — Ethereum/Arbitrum/Base/Optimism EIP-1967 & ZeppelinOS proxy slot decoder, bytecode SHA-256, Sourcify & FreeTSA RFC 3161 oracle.
 - `us_tls_dnssec_dmarc_witness_live` (`$0.02` / call) — US-direct live TCP/443 leaf cert SHA-256, Cloudflare DoH DNSSEC (`AD`), CAA/MX/SPF/DMARC & FreeTSA RFC 3161 witness.
+- `us_zero_ram_web_markdown_fetch_live` (`$0.02` / call) — SSRF-hardened US-direct zero-RAM web-to-Markdown fetcher & FreeTSA RFC 3161 witness ([`ainaive-cloud-offload-lite`](https://github.com/pjrpjr/ainaive-cloud-offload-lite)).
+- `us_airgapped_cloud_sandbox_exec_live` (`$0.05` / call) — Air-gapped US Daytona `networkBlockAll=true` ephemeral sandbox exec + FreeTSA RFC 3161 witness ([`ainaive-cloud-offload-lite`](https://github.com/pjrpjr/ainaive-cloud-offload-lite)).
+- `evm_patch_drift_oracle_live` (`$0.05` / call) — 8-chain 4-standard EVM proxy/beacon/patch-drift verifier with Sourcify v2 & Keccak-256 read-only probes + FreeTSA RFC 3161 seal.
 
 ---
 
