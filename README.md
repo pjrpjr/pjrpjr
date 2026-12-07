@@ -1,14 +1,14 @@
 # Sovereign Verification & Compliance Infrastructure
 
-Zero-dependency, pure-stdlib, offline-verifiable **Ed25519 Bilateral Co-Sign & RFC 3161 TSA** engineering toolkits covering **11 high-stakes 2026–2028 regulatory cliffs, FinOps renewal leverage, and hardware escrow verification** + an **8-in-1 zero-dependency MCP Server**.
+Zero-dependency, pure-stdlib, offline-verifiable **Ed25519 Bilateral Co-Sign & RFC 3161 TSA** engineering toolkits covering **15 high-stakes 2026–2028 regulatory cliffs, FinOps renewal leverage, and hardware escrow verification** + a **12-tool zero-dependency MCP Server (`v0.3.0`)**.
 
 > **Live Flagship Hub & Certificate Verifier:** [pjrpjr.github.io](https://pjrpjr.github.io/) · **HuggingFace Mirror:** [1111dw/sovereign-verification-hub](https://huggingface.co/spaces/1111dw/sovereign-verification-hub)  
-> **Homebrew Tap (12 Formulae):** `brew tap pjrpjr/sovereign` · **MCP Server:** `uvx --from git+https://github.com/pjrpjr/sovereign-verify-mcp sovereign-verify-mcp`  
+> **Homebrew Tap (16 Formulae):** `brew tap pjrpjr/sovereign` · **MCP Server:** `uvx --from git+https://github.com/pjrpjr/sovereign-verify-mcp sovereign-verify-mcp`  
 > **Empirical 2026 Dataset:** [359-Domain U.S. 28 CFR Part 202 Supply-Chain Whitepaper (`v0.3.0`)](https://pjrpjr.github.io/part202-audit-lite/report-2026.html)
 
 ---
 
-## Live Interactive Public Toolkits (12 MIT Repos · 0 `pip` Deps · All HTTP 200)
+## Live Interactive Public Toolkits (MIT Repos · 0 `pip` Deps · HTTP 200)
 
 | # | Toolkit | Live Browser Demo | Statutory / Commercial Cliff | B2B Intake |
 |---:|---|---|---|---|
@@ -23,17 +23,18 @@ Zero-dependency, pure-stdlib, offline-verifiable **Ed25519 Bilateral Co-Sign & R
 | 9 | **[`macr-gate-48e-lite`](https://github.com/pjrpjr/macr-gate-48e-lite)** | [MACR Demo](https://pjrpjr.github.io/macr-gate-48e-lite/) | **OBBBA & IRS Notice 2026-15** §48E/§45Y/§45X PFE MACR (Jan 1, 2027 +5% cliff) | [MACR Safe Harbor](https://github.com/pjrpjr/macr-gate-48e-lite/issues/new/choose) |
 | 10 | **[`gridbond-proof-lite`](https://github.com/pjrpjr/gridbond-proof-lite)** | [GridBond Demo](https://pjrpjr.github.io/gridbond-proof-lite/) | **ERCOT SB 6** (`$50k/MW`, Apr 9, 2027) & FERC 2023-A bond/LC & GeoJSON verifier | [Underwriting Pack](https://github.com/pjrpjr/gridbond-proof-lite/issues/new/choose) |
 | 11 | **[`ppwr-seal-2027-lite`](https://github.com/pjrpjr/ppwr-seal-2027-lite)** | [PPWR Demo](https://pjrpjr.github.io/ppwr-seal-2027-lite/) | **EU PPWR 2025/40** (Feb 12, 2027 fines) PFAS, formulation-drift & Art.39 DoC | [ISO 17025 Lab Kit](https://github.com/pjrpjr/ppwr-seal-2027-lite/issues/new/choose) |
-| 12 | **[`sovereign-verify-mcp`](https://github.com/pjrpjr/sovereign-verify-mcp)** | [MCP Docs](https://pjrpjr.github.io/sovereign-verify-mcp/) | Zero-dependency 8-in-1 stdio MCP Server for Claude Desktop, Cursor & Windsurf | [Enterprise MCP](https://github.com/pjrpjr/sovereign-verify-mcp/issues/new/choose) |
+| 12 | **[`sovereign-verify-mcp`](https://github.com/pjrpjr/sovereign-verify-mcp)** | [MCP Docs](https://pjrpjr.github.io/sovereign-verify-mcp/) | Zero-dependency 12-tool stdio MCP Server (`v0.3.0`) for Claude Desktop, Cursor & Windsurf | [Enterprise MCP](https://github.com/pjrpjr/sovereign-verify-mcp/issues/new/choose) |
 | 13 | **[`smeltgate-232-lite`](https://github.com/pjrpjr/smeltgate-232-lite)** | [Live Oracle](https://store-v2.206.189.67.53.sslip.io) | Section 232 live USITC HTS (`9903.85.68`) & 19 U.S.C. 1484/1592 audit packet | [Section 232 Intake](https://github.com/pjrpjr/smeltgate-232-lite/issues/new?template=customs-audit-inquiry.yml) |
-| 14 | **[`ainaive-cloud-offload-lite`](https://github.com/pjrpjr/ainaive-cloud-offload-lite)** | [x402 Oracles](https://store-v2.206.189.67.53.sslip.io) | Zero-dep SSRF-hardened Zero-RAM web-to-Markdown fetcher, air-gapped Daytona sandbox exec & multi-cloud router | [x402 Quickstart](https://github.com/pjrpjr/causal-bazaar/releases/tag/v2.1.0) |
+| 14 | **[`ainaive-cloud-offload-lite`](https://github.com/pjrpjr/ainaive-cloud-offload-lite)** | [x402 Oracles](https://store-v2.206.189.67.53.sslip.io) | Zero-dep SSRF-hardened Zero-RAM web-to-Markdown fetcher, air-gapped Daytona sandbox exec & multi-cloud router | [x402 Quickstart](https://github.com/pjrpjr/causal-bazaar/releases/tag/v2.2.0) |
 | 15 | **[`iron-atoms`](https://github.com/pjrpjr/iron-atoms)** | [WASM Playground](https://pjrpjr.github.io/iron-atoms/) | 7 OMEGA-100x zero-dep math micro-kernels, 46 KB `no_std` Rust/WASM runtime & PyPI/npm SDKs (`v1.0.0`) | [WASM / x402](https://github.com/pjrpjr/iron-atoms/releases/tag/v1.0.0) |
-| 16 | **[`fast-ipaddress-cext`](https://github.com/pjrpjr/fast-ipaddress-cext)** | [Bazaar Card](https://store-v2.206.189.67.53.sslip.io/card/fast_ipaddress_cext_dropin_v1_1_2) | Zero-copy C99 CPython C-API dual-stack IPv4/IPv6 drop-in & DIR-16/Waldvogel LPM (`v1.2.1`) | [Release v1.2.1](https://github.com/pjrpjr/fast-ipaddress-cext/releases/tag/v1.2.1) |
+| 16 | **[`fast-ipaddress-cext`](https://github.com/pjrpjr/fast-ipaddress-cext)** | [Bazaar Card](https://store-v2.206.189.67.53.sslip.io/card/fast_ipaddress_cext_dualstack_v1_3_2) | Zero-copy C99 CPython C-API dual-stack IPv4/IPv6 drop-in & DIR-16/Waldvogel LPM (`v1.3.2`, 8 wheels) | [Release v1.3.2](https://github.com/pjrpjr/fast-ipaddress-cext/releases/tag/v1.3.2) |
+| 17 | **[`vcg-outcome-escrow`](https://github.com/pjrpjr/vcg-outcome-escrow)** | [Bazaar Card](https://store-v2.206.189.67.53.sslip.io/card/vcg_outcome_escrow_v1_0_0) | Zero-dep exact-rational Generalized VCG clearing, DSIC auditor & conservation escrow (`v1.0.0`) | [Release v1.0.0](https://github.com/pjrpjr/vcg-outcome-escrow/releases/tag/v1.0.0) |
 
 ---
 
-## Live Autonomous Agent APIs (`Causal Bazaar` · 5-Meta-Tool MCP + Base USDC `x402`)
+## Live Autonomous Agent APIs (`Causal Bazaar` · 14/14 Live Base Mainnet `x402` Oracles)
 
-Pay-per-call remote Streamable HTTP MCP marketplace (`<4.5 KB`, 5 meta-tools) with Base Mainnet USDC (`eip155:8453`) `x402` rails ([`https://store-v2.206.189.67.53.sslip.io/x402/info`](https://store-v2.206.189.67.53.sslip.io/x402/info)) · **Official MCP Registry**: [`io.github.pjrpjr/causal-bazaar`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.pjrpjr%2Fcausal-bazaar/versions/2.0.0) · **Glama Connector**: [`io.github.pjrpjr/causal-bazaar`](https://glama.ai/mcp/connectors/io.github.pjrpjr/causal-bazaar) · **MIT Source & Zero-Dep Python/TS x402 Buyer SDKs**: [`pjrpjr/causal-bazaar`](https://github.com/pjrpjr/causal-bazaar) ([`v2.1.0`](https://github.com/pjrpjr/causal-bazaar/releases/tag/v2.1.0)):
+Pay-per-call remote Streamable HTTP MCP marketplace (`<4.5 KB`, 5 meta-tools) with Base Mainnet USDC (`eip155:8453`) `x402` rails ([`https://store-v2.206.189.67.53.sslip.io/x402/info`](https://store-v2.206.189.67.53.sslip.io/x402/info)) · **Official MCP Registry**: [`io.github.pjrpjr/causal-bazaar`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.pjrpjr%2Fcausal-bazaar/versions/2.0.0) · **Glama Connector**: [`io.github.pjrpjr/causal-bazaar`](https://glama.ai/mcp/connectors/io.github.pjrpjr/causal-bazaar) · **MIT Source & Zero-Dep Python/TS x402 Buyer SDKs**: [`pjrpjr/causal-bazaar`](https://github.com/pjrpjr/causal-bazaar) ([`v2.2.0`](https://github.com/pjrpjr/causal-bazaar/releases/tag/v2.2.0)):
 
 - `part202_us_forensic_oracle_live` (`$0.05` / call) — US-direct 28 CFR Part 202 `/ads.txt`, `sellers.json`, cookie-sync & FreeTSA RFC 3161 forensic oracle.
 - `smeltgate_232_usitc_oracle_live` (`$0.03` / call) — Section 232 live USITC Reststop HTS & Reasonable Care audit oracle.
@@ -41,7 +42,7 @@ Pay-per-call remote Streamable HTTP MCP marketplace (`<4.5 KB`, 5 meta-tools) wi
 - `us_tls_dnssec_dmarc_witness_live` (`$0.02` / call) — US-direct live TCP/443 leaf cert SHA-256, Cloudflare DoH DNSSEC (`AD`), CAA/MX/SPF/DMARC & FreeTSA RFC 3161 witness.
 - `us_zero_ram_web_markdown_fetch_live` (`$0.02` / call) — SSRF-hardened US-direct zero-RAM web-to-Markdown fetcher & FreeTSA RFC 3161 witness ([`ainaive-cloud-offload-lite`](https://github.com/pjrpjr/ainaive-cloud-offload-lite)).
 - `us_airgapped_cloud_sandbox_exec_live` (`$0.05` / call) — Air-gapped US Daytona `networkBlockAll=true` ephemeral sandbox exec + FreeTSA RFC 3161 witness ([`ainaive-cloud-offload-lite`](https://github.com/pjrpjr/ainaive-cloud-offload-lite)).
-- `evm_patch_drift_oracle_live` (`$0.05` / call) — 8-chain 4-standard EVM proxy/beacon/patch-drift verifier with Sourcify v2 & Keccak-256 read-only probes + FreeTSA RFC 3161 seal.
+- `evm_patch_drift_oracle_live` (`$0.05` / call) — 8-chain 4-standard EVM proxy/beacon/patch-drift verifier with Sourcify v2 metadata, Keccak-256 read-only probes, 9 curated L1/L2 DeFi protocol presets + FreeTSA RFC 3161 seal.
 
 ---
 
