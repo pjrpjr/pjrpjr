@@ -29,6 +29,8 @@ Zero-dependency, pure-stdlib, offline-verifiable **Ed25519 Bilateral Co-Sign & R
 | 15 | **[`iron-atoms`](https://github.com/pjrpjr/iron-atoms)** | [WASM Playground](https://pjrpjr.github.io/iron-atoms/) | 7 OMEGA-100x zero-dep math micro-kernels, 46 KB `no_std` Rust/WASM runtime & PyPI/npm SDKs (`v1.0.0`) | [WASM / x402](https://github.com/pjrpjr/iron-atoms/releases/tag/v1.0.0) |
 | 16 | **[`fast-ipaddress-cext`](https://github.com/pjrpjr/fast-ipaddress-cext)** | [Bazaar Card](https://store-v2.206.189.67.53.sslip.io/card/fast_ipaddress_cext_dualstack_v1_3_2) | Zero-copy C99 CPython C-API dual-stack IPv4/IPv6 drop-in & DIR-16/Waldvogel LPM (`v1.3.2`, 8 wheels) | [Release v1.3.2](https://github.com/pjrpjr/fast-ipaddress-cext/releases/tag/v1.3.2) |
 | 17 | **[`vcg-outcome-escrow`](https://github.com/pjrpjr/vcg-outcome-escrow)** | [Bazaar Card](https://store-v2.206.189.67.53.sslip.io/card/vcg_outcome_escrow_v1_0_0) | Zero-dep exact-rational Generalized VCG clearing, DSIC auditor & conservation escrow (`v1.0.0`) | [Release v1.0.0](https://github.com/pjrpjr/vcg-outcome-escrow/releases/tag/v1.0.0) |
+| 18 | **[`fastmesh-verify`](https://github.com/pjrpjr/fastmesh-verify)** | [1-min Live Check](https://product.fastmesh.dev/) | Zero-dep CLI verifying AI API capacity before you rely on it: alive/dead verdict, measured latency & reachable-model list per credential, timestamped JSON + exit codes for pipeline gating | [Capacity Check](https://github.com/pjrpjr/fastmesh-verify/issues/new) |
+
 
 ---
 
